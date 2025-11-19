@@ -60,3 +60,7 @@ The goal is to create a plug-and-play actuator unit for testing and integration 
 ## 🧠 Example
 [![Demo Video](https://img.youtube.com/vi/TiwMHKVwiJI/0.jpg)](https://youtu.be/TiwMHKVwiJI)
 
+## 🛒 Store
+[![Lazada – FondTech](https://img.shields.io/badge/Lazada-FondTech-blue)](https://www.lazada.co.th/shop/fondtech)
+Official FondTech store on Lazada Thailand for electronics, tools, and accessories.
+
